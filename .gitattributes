@@ -14,3 +14,7 @@
 * text=auto eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
+# BEGIN dev agent-history
+"/.specstory" export-ignore
+"/.specstory/**" export-ignore
+# END dev agent-history

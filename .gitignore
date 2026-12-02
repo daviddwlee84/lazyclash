@@ -50,3 +50,8 @@
 
 # Native Windows build output (fixtures remain scoped beneath their test directories).
 /*.exe
+# BEGIN dev agent-history
+/.specstory/history
+/.specstory/references
+/.claude/plans
+# END dev agent-history
